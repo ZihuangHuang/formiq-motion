@@ -1,9 +1,9 @@
 
 const scope=self.registration.scope
 const prefix='formiq-'+scope+'-'
-const version=prefix+'v3-5d819a52dd2d2ec8'
+const version=prefix+'v3-607ba233f60b8a51'
 const absolute=path=>new URL(path,scope).href
-const core=new Map(Object.entries({"./assets/index-BfUv06R1.css":"b4f33bf8bb1fa55b6dd98ba47a2e47614df1248e2b2ae85b2fa8b17c6c0dcb6d","./assets/index-BpGucWcM.js":"e7f6b7f8465c09cf0a4b56065e612049bee0e939235abe262ea8768f54a0052b","./assets/pose.worker-BcuDk8x0.js":"752a05fdf1bdd98fd54676f4121e10fe4ef90444e3828b24d6182ae92fc41b0b","./assets/src-D6rmkOLj.js":"17a6af2ce1b1a5cba8771229873aaec2cd81c8e6bfe36a954c98b9835faf79c2","./index.html":"f16fdc8698e7f440a6b8ff973181e5b35237ab13983380e6d5bae3fc26867269"}).map(([p,d])=>[absolute(p),d]))
+const core=new Map(Object.entries({"./assets/index-BT6Z2BjS.css":"b2a46d794af2d2dd4114ce04f31d8215796d0d3f86ec4b4305793882c845e4d4","./assets/index-muWoRdmh.js":"d296605fbc4f1ec044dec86bcb36e4730195c7ef90e66f9a02255b216e5fcf01","./assets/pose.worker-BcuDk8x0.js":"752a05fdf1bdd98fd54676f4121e10fe4ef90444e3828b24d6182ae92fc41b0b","./assets/src-C4IZ57xU.js":"345e4eae12fd3d0b9e4457f28a0f3703726fe5dea34e470b4a1d8c1bb6a9917c","./index.html":"3f4934689077d811e4c2b8c0b8afbed09f7d41eee3865e93e26ef42f080c3ddf"}).map(([p,d])=>[absolute(p),d]))
 const optional=new Set(["./FormIQ-QR.png","./icon-192.png","./icon-512.png","./manifest.webmanifest","./mark.svg"].map(absolute))
 const indexURL=absolute('./index.html')
 
