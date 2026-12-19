@@ -1,8 +1,8 @@
 
 const prefix='formiq-'+self.registration.scope+'-'
-const version=prefix+'17ff22c8cd373b'
-const assets=new Set(["./assets/index-Cxui0prF.js","./assets/index-Dos9fQ_U.css","./assets/pose.worker-CHggjVzs.js","./assets/src-D_cBKVFI.js","./assets/vision-DPalmlpc.js","./icon-192.png","./icon-512.png","./index.html","./licenses.txt","./manifest.webmanifest","./mark.svg","./models/pose_landmarker_lite.task","./wasm/vision_wasm_internal.js","./wasm/vision_wasm_internal.wasm","./wasm/vision_wasm_module_internal.js","./wasm/vision_wasm_module_internal.wasm"].map(p=>new URL(p,self.registration.scope).href))
-self.addEventListener('install',event=>event.waitUntil(caches.open(version).then(c=>c.addAll(["./assets/index-Cxui0prF.js","./assets/index-Dos9fQ_U.css","./assets/pose.worker-CHggjVzs.js","./assets/src-D_cBKVFI.js","./assets/vision-DPalmlpc.js","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest","./mark.svg"]))))
+const version=prefix+'12e6d883aebfce'
+const assets=new Set(["./assets/index-D5DnGXQo.js","./assets/index-Dos9fQ_U.css","./assets/pose.worker-CHggjVzs.js","./assets/src-Da2tem4T.js","./assets/vision-DPalmlpc.js","./icon-192.png","./icon-512.png","./index.html","./licenses.txt","./manifest.webmanifest","./mark.svg","./models/pose_landmarker_lite.task","./wasm/vision_wasm_internal.js","./wasm/vision_wasm_internal.wasm","./wasm/vision_wasm_module_internal.js","./wasm/vision_wasm_module_internal.wasm"].map(p=>new URL(p,self.registration.scope).href))
+self.addEventListener('install',event=>event.waitUntil(caches.open(version).then(c=>c.addAll(["./assets/index-D5DnGXQo.js","./assets/index-Dos9fQ_U.css","./assets/pose.worker-CHggjVzs.js","./assets/src-Da2tem4T.js","./assets/vision-DPalmlpc.js","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest","./mark.svg"]))))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  await Promise.all((await caches.keys()).filter(k=>k.startsWith(prefix)&&k!==version).map(k=>caches.delete(k)))
  await self.clients.claim()
